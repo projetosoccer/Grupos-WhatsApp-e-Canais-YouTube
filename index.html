@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divulga Tech</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">DivulgaTech</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="filters">
+        <button class="filter-btn" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="whatsapp">WhatsApp</button>
+        <button class="filter-btn" data-filter="youtube">YouTube</button>
+        <button class="filter-btn" data-filter="instagram">Instagram</button>
+        <input type="text" id="searchInput" placeholder="Buscar grupos/canais...">
+    </section>
+
+    <main class="cards-container">
+        <div class="card whatsapp">
+            <img src="assets/icons/whatsapp.png" alt="WhatsApp">
+            <h3>Grupo de Tecnologia</h3>
+            <a href="#" target="_blank" class="btn">Entrar / Acessar</a>
+        </div>
+        <div class="card youtube">
+            <img src="assets/icons/youtube.png" alt="YouTube">
+            <h3>Canal de Reviews</h3>
+            <a href="#" target="_blank" class="btn">Entrar / Acessar</a>
+        </div>
+        <div class="card instagram">
+            <img src="assets/icons/instagram.png" alt="Instagram">
+            <h3>Perfil de Dicas</h3>
+            <a href="#" target="_blank" class="btn">Entrar / Acessar</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 DivulgaTech. Todos os direitos reservados.</p>
+        <div class="socials">
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
